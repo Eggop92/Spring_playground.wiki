@@ -1,0 +1,2 @@
+### 18-08-2018 ###
+He creado el entorno de desarrollo e instalado las herramientas que creo que voy a necesitar, como el ide CODE, maven y git. Ademas he creado el repositorio en GITHUB y lo he preparado con spring, pero al no lograr ejecutarlo correctamente he decidido no hacer comit hasta que este seguro de que funciona, o al menos de que compila.
