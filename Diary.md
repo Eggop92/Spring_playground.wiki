@@ -1,6 +1,8 @@
 ### 20-08-2018 ###
 He instalado la base de datos MySQL (con bastantes problemas). He cambiado el editor de código de CODE a ECLIPSE, pero aun asi no me gusta, faltan herramientas básicas, y la estetica me cuesta usarla, ademas estan mal hechos los contrastes en varios botones e inputs, por lo que se hace dificil de usar.
+
 He creado una nueva rama para aprender a usar la conexion con la base de datos (aunque se llama build-REST).
+
 Siguiendo el tutorial de Spring para la conexion a MySQL logre que compilase y ejecutase la recuperacion de datos y el guardado de una tabla de usuarios.
 
 
