@@ -1,3 +1,7 @@
+### 21-08-2018 ###
+
+He cambiado la maquina virtual por el host en windows. He vuelto a usar CODE en windows y va mucho mejor que en la MV. He tenido un problema al reproducir el entorno en windows y es que al descargar la app desde github, no habia una carpeta llamada .mvn con unas clases necesarias para el correcto funcionamiento. Esta carpeta venia en el set inicial que se descargaba del spring inicializer, pero no estaba subida a git.
+
 ### 20-08-2018 ###
 He instalado la base de datos MySQL (con bastantes problemas). He cambiado el editor de código de CODE a ECLIPSE, pero aun asi no me gusta, faltan herramientas básicas, y la estetica me cuesta usarla, ademas estan mal hechos los contrastes en varios botones e inputs, por lo que se hace dificil de usar.
 
