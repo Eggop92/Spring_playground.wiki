@@ -1,3 +1,9 @@
+### 24-08-2018 ###
+
+Finalizada la funcionalidad básica del controlador de usuarios, incluido el PUT que estaba dando problemas.
+
+Respecto a la base de datos, he visto que la propiedad spring.jpa.hibernate.ddl-auto=create puesta en aplication.properties hace que cada vez que se inicia el programa, se cree de nuevo la base de datos. Esta pensado para poder ejecutar los tests sin problemas.
+
 ### 23-08-2018 ###
 
 He cubierto de funcionalidad basica (crear, obtener, modificar, borrar y obtener todos) del controlador para usuarios. He de saber bien porque no funciona correctamente el comando del PUT, porque espera los parametros por URL en lugar de por el body.
