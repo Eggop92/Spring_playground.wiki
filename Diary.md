@@ -2,7 +2,9 @@
 
 He cubierto de funcionalidad basica (crear, obtener, modificar, borrar y obtener todos) del controlador para usuarios. He de saber bien porque no funciona correctamente el comando del PUT, porque espera los parametros por URL en lugar de por el body.
 
-He descubierto que cada vez que lanzo el comando de nuevo, los datos que habia en la bbdd se borran. Es decir, mientras que el programa esta ejecutandose, los datos son persistidos en la bbdd, puedo hacer un select y obtener los datos, pero cuando reinicio el programa del servidor, estos datos persistidos desaparecen. Tengo que averiguar porque.
+He descubierto que cada vez que lanzo el comando de nuevo, los datos que había en la bbdd se borran. Es decir, mientras que el programa esta ejecutándose, los datos son persistidos en la bbdd, puedo hacer un select y obtener los datos, pero cuando reinicio el programa del servidor, estos datos persistidos desaparecen. Tengo que averiguar porque.
+
+Un problema personal no me permitió acabar de hacer lo que estaba haciendo y por ello no hice commit.
 
 ### 21-08-2018 ###
 
