@@ -1,8 +1,17 @@
+### 24-08-2018 ###
+
+He creado una segunda entidad País. Tras comprobar que funcionaba correctamente, he creado una relación bidireccional entre usuario y país. Parecía que todo iba bien, pero al tratar de hacer un fetch de un usuario con un país, ha dado error. Creo que es por lo mismo que pasa en el trabajo, que hay una relación doble y entra en un bucle infinito de fetch'es. Supongo que tendré que crear los beans para evitar este tipo de problema.
+
+* Crear beans para país y usuario e insertarlos en los request y answers.
+
 ### 23-08-2018 ###
 
 Finalizada la funcionalidad básica del controlador de usuarios, incluido el PUT que estaba dando problemas.
 
 Respecto a la base de datos, he visto que la propiedad spring.jpa.hibernate.ddl-auto=create puesta en aplication.properties hace que cada vez que se inicia el programa, se cree de nuevo la base de datos. Esta pensado para poder ejecutar los tests sin problemas.
+
+* Averiguar como crear tests.
+* Averiguar como evitar que se resetee la bbdd.
 
 ### 22-08-2018 ###
 
