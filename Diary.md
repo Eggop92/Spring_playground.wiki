@@ -1,3 +1,9 @@
+### 25-08-2018 ###
+
+He creado los beans para pais y usuario, y cambiado los controladores a los nuevos beans, de manera que se evita el bucle infinito de los fetch.
+
+No confío en que pueda ponerlos en el request, y que se lea el bean entero, ya que por ejemplo, ¿Como se guardara el Pais en el usuario? Hay que meter el pais entero...
+
 ### 24-08-2018 ###
 
 He creado una segunda entidad País. Tras comprobar que funcionaba correctamente, he creado una relación bidireccional entre usuario y país. Parecía que todo iba bien, pero al tratar de hacer un fetch de un usuario con un país, ha dado error. Creo que es por lo mismo que pasa en el trabajo, que hay una relación doble y entra en un bucle infinito de fetch'es. Supongo que tendré que crear los beans para evitar este tipo de problema.
