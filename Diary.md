@@ -6,8 +6,8 @@ Coloque un basecontroller del que pueden descender ambos controladores, para fun
 
 He investigado un poco sobre incluir una pagina AngularJS al sistema, que pudiera recoger la utilizar la API que hemos creado hasta ahora.
 
-Incluir una single page aplication con AngularJS que alimente la API que hemos creado.
-Incluir un sistema de autenticación al sistema, para que no cualquiera pueda modificar los datos creados.
+* Incluir una single page aplication con AngularJS que alimente la API que hemos creado.
+* Incluir un sistema de autenticación al sistema, para que no cualquiera pueda modificar los datos creados.
 
 ### 25-08-2018 ###
 
