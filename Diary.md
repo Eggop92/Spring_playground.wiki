@@ -1,3 +1,14 @@
+### 26-08-2018 ###
+
+Hoy he arreglado los fallos que había ayer con el bean. Al investigar he visto que nadie trae los beans como parámetros, siempre se traen cada elemento del propio bean por parámetro. Me parece un poco rollo, sobretodo para grandes formularios, o entidades con muchos datos.
+
+Coloque un basecontroller del que pueden descender ambos controladores, para funcionalidad común, aunque aun no he encontrado ninguna (esperaba que un parseBody pudiera ir ahí, pero no).
+
+He investigado un poco sobre incluir una pagina AngularJS al sistema, que pudiera recoger la utilizar la API que hemos creado hasta ahora.
+
+Incluir una single page aplication con AngularJS que alimente la API que hemos creado.
+Incluir un sistema de autenticación al sistema, para que no cualquiera pueda modificar los datos creados.
+
 ### 25-08-2018 ###
 
 He creado los beans para pais y usuario, y cambiado los controladores a los nuevos beans, de manera que se evita el bucle infinito de los fetch.
