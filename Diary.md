@@ -1,3 +1,13 @@
+### 27-08-2018 ###
+
+He intentado añadir y ejecutar algunos test. Sin embargo no he tenido éxito. He creado un test según el tutorial https://spring.io/guides/gs/spring-boot/ Pero parecía que IntelIJ no lograba saber que eso era un test y no hacia nada con el.
+
+Luego intente añadir un JunitTest que IntellIJ proporciona y este si parecía funcionar y ejecutar, pero no tenia las mismas facilidades que el test de Spring.
+
+Sin saber como, intellIJ pareció reconocer el primer test que había creado, y le dio colores e inspect code, pero aun no se bien como ejecutarlo, ni que condiciones poner o usar.
+
+* Incluir diferentes TestCases para los métodos que tenemos hasta ahora y averiguar como hacerlos funcionar correctamente.
+
 ### 26-08-2018 ###
 
 Hoy he arreglado los fallos que había ayer con el bean. Al investigar he visto que nadie trae los beans como parámetros, siempre se traen cada elemento del propio bean por parámetro. Me parece un poco rollo, sobretodo para grandes formularios, o entidades con muchos datos.
