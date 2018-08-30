@@ -10,6 +10,8 @@ Tutorial para seguridad: http://spring.io/guides/tutorials/spring-security-and-a
 
 http://spring.io/guides/topicals/spring-security-architecture/
 
+Tutorial para incluir AngularJS y spring: https://www.adictosaltrabajo.com/tutoriales/springmvc-angular/
+
 ### Enlaces de ejecucion ###
 
 Direccion del servicio: http://localhost:8080/greeting?name=juan
