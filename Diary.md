@@ -1,3 +1,13 @@
+### 30-08-2018 ###
+
+He descartado los tests por ahora.
+
+He incluido la aplicación AngularJS para recoger los datos del backend, y poder mostrarlo en el frontEnd. Necesito aprender como configurar esa pagina y como llevar correctamente todos los archivos que necesita, incluidos CSS. He modificado el controlador de País para que se ajuste a las peticiones de Angular, y sorprendentemente hace mas fácil y elegante la gestión de estos datos en el backend.
+
+* Ajustar el resto de Controladores y métodos a esta nueva versión.
+* Aprender AngularJS para que sea navegable y poder cambiar la vista sin recargar la pagina.
+* Asegurarme que los datos se cargan y guardan correctamente.
+
 ### 27-08-2018 ###
 
 He intentado añadir y ejecutar algunos test. Sin embargo no he tenido éxito. He creado un test según el tutorial https://spring.io/guides/gs/spring-boot/ Pero parecía que IntelIJ no lograba saber que eso era un test y no hacia nada con el.
